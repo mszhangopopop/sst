@@ -1,0 +1,18 @@
+Package: com.iosdump.sst
+Name: SST
+Description: 系统界面精简
+ * 桌面：禁用 App 资源库与桌面下拉搜索，隐藏底部小横条，透明 Dock 背景，隐藏翻页小点，打开 App 后自动关闭文件夹
+ * 锁屏：禁用左滑相机，隐藏手电筒/相机按钮与专注模式提示，通知不亮屏，自动面容解锁，锁屏/解锁静音，零唤醒动画
+ * 截图：禁止截图预览并静音快门声
+ * 相机：录像时可在快门旁暂停/继续录制，点击帧率切换录像格式，录像中可开关闪光灯，计时显示毫秒
+ * 无线：彻底关闭 Wi-Fi 与蓝牙
+ * 设置：隐藏设置 App 列表分割线
+Maintainer: iosdump
+Author: iosdump
+Section: iosdump-Tweaks
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.axs.sst
+Replaces: com.axs.sst
+Icon: file:///var/jb/Library/PreferenceBundles/SSTPrefs.bundle/icon@2x.png
+Architecture: iphoneos-arm64
+Version: 5.2.0-34
